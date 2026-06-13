@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <form id="studentForm">
+      <h1>Student Registration Form</h1>
+      <p class="subtitle">Please fill in the details below.</p>
+
+      <div class="form-group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your full name" required>
+        <small></small>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="example@email.com" required>
+        <small></small>
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="10 digit phone number" required>
+        <small></small>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="dob">Date of Birth</label>
+          <input type="date" id="dob" required>
+          <small></small>
+        </div>
+
+        <div class="form-group">
+          <label for="course">Course</label>
+          <select id="course" required>
+            <option value="">Select course</option>
+            <option>Web Development</option>
+            <option>Python Programming</option>
+            <option>Data Science</option>
+            <option>UI/UX Design</option>
+          </select>
+          <small></small>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Gender</label>
+        <div class="radio-group">
+          <label><input type="radio" name="gender" value="Male"> Male</label>
+          <label><input type="radio" name="gender" value="Female"> Female</label>
+          <label><input type="radio" name="gender" value="Other"> Other</label>
+        </div>
+        <small id="genderError"></small>
+      </div>
+
+      <div class="form-group">
+        <label>Skills</label>
+        <div class="checkbox-group">
+          <label><input type="checkbox" name="skills" value="HTML"> HTML</label>
+          <label><input type="checkbox" name="skills" value="CSS"> CSS</label>
+          <label><input type="checkbox" name="skills" value="JavaScript"> JavaScript</label>
+        </div>
+        <small id="skillsError"></small>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Why do you want to join?</label>
+        <textarea id="message" rows="4" placeholder="Write at least 20 characters..." required></textarea>
+        <small></small>
+      </div>
+
+      <div class="form-group terms">
+        <label>
+          <input type="checkbox" id="terms">
+          I agree to the terms and conditions
+        </label>
+        <small id="termsError"></small>
+      </div>
+
+      <button type="submit">Submit Form</button>
+
+      <p id="successMessage"></p>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
